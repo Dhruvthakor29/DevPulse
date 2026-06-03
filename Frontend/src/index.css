@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand Colors */
+  --color-primary: #6366f1;
+  --color-primary-light: #818cf8;
+  --color-primary-dark: #4f46e5;
+
+  --color-secondary: #10b981;
+  --color-secondary-light: #34d399;
+  --color-secondary-dark: #059669;
+
+  --color-tertiary: #f59e0b;
+  --color-tertiary-light: #fbbf24;
+  --color-tertiary-dark: #d97706;
+
+  /* Backgrounds */
+  --color-background: #0f172a;
+  --color-surface: #17213d;
+  --color-surface-hover: #1e2b4d;
+  --color-card: #16203b;
+  --color-dashboard: #171F33;
+
+  /* Text */
+  --color-text-primary: #e2e8f0;
+  --color-text-secondary: #94a3b8;
+  --color-text-muted: #64748b;
+  --color-text-db: #C0C1FF;
+
+  /* Borders */
+  --color-border: #283451;
+  --color-border-light: #334155;
+
+  /* Fonts */
+  --font-sans: "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  /* Radius */
+  --radius-card: 24px;
+  --radius-button: 10px;
+
+  /* Shadows */
+  --shadow-card: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-slate-950 text-slate-100 font-sans;
+  }
+
+  /* Firefox */
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: #6366f1 #0f172a;
+  }
+
+  /* Chrome, Edge, Safari */
+  *::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+
+  *::-webkit-scrollbar-track {
+    background: #0f172a;
+    border-radius: 999px;
+  }
+
+  *::-webkit-scrollbar-thumb {
+    background: linear-gradient(
+        180deg,
+        #a5b4fc,
+      #818cf8,
+      #6366f1
+    );
+    border-radius: 999px;
+    border: 2px solid #0f172a;
+    box-shadow:
+      0 0 10px rgba(99, 102, 241, 0.4),
+      0 0 20px rgba(99, 102, 241, 0.2);
+  }
+
+  *::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(
+      180deg,
+      #c7d2fe,
+      #a5b4fc,
+      #818cf8
+    );
+    box-shadow:
+      0 0 15px rgba(129, 140, 248, 0.7),
+      0 0 25px rgba(129, 140, 248, 0.4);
+  }
+
+  *::-webkit-scrollbar-corner {
+    background: #0f172a;
+  }
+}
